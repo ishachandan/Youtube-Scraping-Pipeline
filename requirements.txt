@@ -1,0 +1,6 @@
+pandas
+yt-dlp
+youtube-transcript-api
+tqdm
+pydub
+faster-whisper
